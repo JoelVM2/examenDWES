@@ -23,12 +23,7 @@ namespace examenDWES.Controller
 
                 Digimon json = JsonConvert.DeserializeObject<Digimon>(stringJson);
                 Console.WriteLine(json);
-                foreach (var item in json.Types)
-                {
-                    Console.WriteLine(item);   
-                }
-
-                Console.WriteLine("hola");
+               
                 return json;
             }
             catch

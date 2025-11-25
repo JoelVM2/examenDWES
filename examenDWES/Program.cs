@@ -8,7 +8,7 @@ namespace programMenu
     {
         static async Task Main(string[] args)
         {
-            var savedList = new List<Digimon>();
+            List<Digimon>  savedList = new List<Digimon>();
             while (true) {
                 try
                 {
@@ -24,6 +24,7 @@ namespace programMenu
                             await MostrarDigimon(savedList);
                             break;
                         case 2:
+                            Console.WriteLine("Mostrar digimon guardados");
                             ListItems(savedList);
                             break;
                         case 3:
@@ -102,11 +103,11 @@ namespace programMenu
                 return;
             }
 
-            Console.WriteLine("=== ELEMENTOS GUARDADOS ===");
+            Console.WriteLine("=== MIS DIGIMONS===");
             for (int i = 0; i < savedList.Count; i++)
             {
                 var p = savedList[i];
-                Console.WriteLine($"{i + 1}. {p.Name} \n {p.Id} \n {p.Type} \n  ");
+                Console.WriteLine($"{i + 1}. {p.Name} \n {p.Id} \n {p.Types} \n  {p.Levels} ");
             }
         }
 
